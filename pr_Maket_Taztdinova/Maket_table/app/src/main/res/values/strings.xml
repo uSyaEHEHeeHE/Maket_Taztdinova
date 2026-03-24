@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="email">Email</string>
+    <string name="log">Логин</string>
+    <string name="email_vvod">Введите почту</string>
+    <string name="login_vvod">Введите логин</string>
+    <string name="vvod">Отправить</string>
+</resources>
